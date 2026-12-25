@@ -68,6 +68,8 @@ terraform apply -var-file=terraform.tfvars
 
 **Bicep**
 
+After creating the resource group, preview the deployment by replacing `az deployment group create` below with `az deployment group what-if`. Keep the same group, template and parameters. Review unexpected changes before running `create`. See [what-if permissions and limitations](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-what-if).
+
 ```bash
 az group create --name rg-demo --location eastus
 az deployment group create \
